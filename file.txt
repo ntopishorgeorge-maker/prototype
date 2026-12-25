@@ -1,0 +1,28 @@
+garde-robe/
+├── .github/workflows/deploy.yml
+├── .gitignore
+├── index.html
+├── package.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vite.config.js
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── index.css
+    ├── hooks/useWardrobe.js
+    ├── lib/
+    │   ├── constants.js
+    │   ├── color.js
+    │   ├── image.js
+    │   ├── db.js
+    │   ├── samples.js
+    │   ├── stylist.js
+    │   └── backup.js
+    └── components/
+        ├── ui.jsx
+        ├── Header.jsx
+        ├── GarmentForm.jsx
+        ├── Archive.jsx
+        ├── Atelier.jsx
+        └── Lookbook.jsx

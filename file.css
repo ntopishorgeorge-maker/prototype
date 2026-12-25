@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-alabaster font-sans text-sm text-obsidian antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display font-medium;
+  }
+  :focus-visible {
+    outline: 1px solid #2c2520;
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: #b89f7d;
+    color: #141413;
+  }
+}
+
+@layer components {
+  .micro {
+    @apply text-[10px] font-medium uppercase tracking-[0.12em];
+  }
+  .field {
+    @apply w-full rounded border border-hairline bg-alabaster px-3 py-3 text-base text-obsidian transition-colors duration-300 ease-couture placeholder:text-taupe focus:border-espresso focus:outline-none sm:text-sm;
+  }
+  .icon-button {
+    @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded text-taupe transition-colors duration-300 ease-couture hover:bg-hairline hover:text-obsidian disabled:opacity-40;
+  }
+  .reveal {
+    animation: reveal 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(10px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
